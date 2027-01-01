@@ -1,0 +1,61 @@
+{
+  "source": "Global 2.0.0 (103) UnityCache IconRole textures; names from canonical loc_e_role; original ASTC decoded locally, vertically oriented, and resized to 40\u00d740 for display. Role 7 Almighty has no verified sprite in the retained cache; text fallback. Role 6 None is not a unit class.",
+  "icons": {
+    "iconrole01": {
+      "source_texture": "IconRole01",
+      "bundle_sha256": "6dc5b8ddd49350e445c6a31c029a8a304e4a4b648f04538b126009aff6deaea5",
+      "unity_revision": "2022.3.62f2",
+      "role_id": 1,
+      "role": "Raid",
+      "png_sha256": "40cabdd58e24b7152b5b016e380f6d6799c622301c279b846a82028c9bec23b3"
+    },
+    "iconrole02": {
+      "source_texture": "IconRole02",
+      "bundle_sha256": "6b289541a47f32fd320b8fdd7f956506d7aa9d4429133747a26b8aafca21e520",
+      "unity_revision": "2022.3.62f2",
+      "role_id": 2,
+      "role": "Generic",
+      "png_sha256": "fe6b4c76fe0564c6115e9de52002c526936d7a367f5d24b4d58f94d7d484767a"
+    },
+    "iconrole03": {
+      "source_texture": "IconRole03",
+      "bundle_sha256": "77659e24ce4c6e4a7c49ab10d82825af78c1bc5466115eeed3cb31ecf3859c6a",
+      "unity_revision": "2022.3.62f2",
+      "role_id": 3,
+      "role": "Sniper",
+      "png_sha256": "b1417dc7b0748369daac1416be85a7b7c51ec1b2803c403d5bf3f40a819ab865"
+    },
+    "iconrole04": {
+      "source_texture": "IconRole04",
+      "bundle_sha256": "a52086782cd08c58c406c07a80d4522978404394465e41578d017229d49b55c9",
+      "unity_revision": "2022.3.62f2",
+      "role_id": 4,
+      "role": "Armored",
+      "png_sha256": "7ec8428308f3532baef8f9fd807d9d186bacef374814fbfe2b17720ac33e32e3"
+    },
+    "iconrole05": {
+      "source_texture": "IconRole05",
+      "bundle_sha256": "c7a2875be0a0ac5a4adca4a45d3a660a1e8732aa225e739ca370edd8c65246aa",
+      "unity_revision": "2022.3.62f2",
+      "role_id": 5,
+      "role": "Bombardment",
+      "png_sha256": "607b3e6e732ef613c9ea467f85a3a8c34a59b6c05ee3feffd7bea7ce171d3695"
+    },
+    "iconrole08": {
+      "source_texture": "IconRole08",
+      "bundle_sha256": "9e05dbdaa7ceda613da8aeda25b29e1d9b5d36ca5649145c6bcfd9cb62e2d09c",
+      "unity_revision": "2022.3.62f2",
+      "role_id": 8,
+      "role": "Close Combat",
+      "png_sha256": "58fbfbf2333908a60b51765544f7bac182e7fdd93389afe39f8676baae9b7bae"
+    },
+    "iconrole09": {
+      "source_texture": "IconRole09",
+      "bundle_sha256": "fe61a07c57c80ed50f5e1d10d2f2451f896101fbcf602e28a8224d9cd3850071",
+      "unity_revision": "2022.3.62f2",
+      "role_id": 9,
+      "role": "Support",
+      "png_sha256": "8424b6c398cd98ea8e69759284499a0ef2590df2654031e9840df058b60d4e9c"
+    }
+  }
+}

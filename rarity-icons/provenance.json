@@ -1,0 +1,41 @@
+{
+  "source": "Global 2.0.0 (103) UnityCache RarityText sprites, original colors preserved; decoded ASTC, cropped transparent padding and resized to 34px high.",
+  "assets": {
+    "r": {
+      "source_texture": "RarityText_R",
+      "bundle_sha256": "dd7fceee1bb0487067cd38c880c3e60be6ce2bb3710b9e0d5c13179ab0c693e8",
+      "unity_revision": "2022.3.62f2",
+      "crop": [
+        97,
+        90,
+        313,
+        308
+      ],
+      "png_sha256": "a368df6da2e298125f0a871864f10333546858ec834e4347b0f0c797208b58eb"
+    },
+    "sr": {
+      "source_texture": "RarityText_SR",
+      "bundle_sha256": "59f106e5110d76249bc39c4ace5375cc5e8177bdc31bb4cbcc8977c15f8a0475",
+      "unity_revision": "2022.3.62f2",
+      "crop": [
+        60,
+        85,
+        336,
+        312
+      ],
+      "png_sha256": "4c1d1a5e3a9320004c03d349f895f3ddff1cc5ad6b7003de7e2d2bff244b9ff4"
+    },
+    "ur": {
+      "source_texture": "RarityText_UR",
+      "bundle_sha256": "8495f2da2026e2630fd6d7fd5547a46be11cbf7b49358195ccce3a7a2449775e",
+      "unity_revision": "2022.3.62f2",
+      "crop": [
+        54,
+        85,
+        342,
+        305
+      ],
+      "png_sha256": "644bb7a8367335b7cd212cd8f1750f92fe63e378e76591f16014ad18fa57c5e8"
+    }
+  }
+}
